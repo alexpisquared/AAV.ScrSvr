@@ -10,7 +10,7 @@
     <PackageVersion Include="Azure.Security.KeyVault.Secrets" Version="4.12.0" />
     <PackageVersion Include="CommunityToolkit.Mvvm" Version="8.4.2" />
     <PackageVersion Include="EntityFramework" Version="6.5.2" />
-    <PackageVersion Include="HtmlAgilityPack" Version="1.13.1" />
+    <PackageVersion Include="HtmlAgilityPack" Version="1.13.2" />
     <PackageVersion Include="LibVLCSharp" Version="3.10.2" />
     <PackageVersion Include="LibVLCSharp.WPF" Version="3.10.2" />
     <PackageVersion Include="LiveCharts.Wpf" Version="0.9.7" />
